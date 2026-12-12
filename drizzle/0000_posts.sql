@@ -1,0 +1,1 @@
+CREATE TABLE posts (id TEXT PRIMARY KEY, region TEXT NOT NULL DEFAULT 'iljuk', category TEXT NOT NULL, title TEXT NOT NULL, body TEXT NOT NULL, source_url TEXT NOT NULL DEFAULT '', author_id TEXT NOT NULL, author_name TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'pending', created_at TEXT NOT NULL, checked_at TEXT, closed INTEGER NOT NULL DEFAULT 0);

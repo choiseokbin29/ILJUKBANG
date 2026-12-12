@@ -1,0 +1,1 @@
+CREATE TABLE revisions (id TEXT PRIMARY KEY, post_id TEXT NOT NULL, action TEXT NOT NULL, actor TEXT NOT NULL, created_at TEXT NOT NULL);
